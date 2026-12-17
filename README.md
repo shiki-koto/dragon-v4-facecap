@@ -5,6 +5,12 @@
 - **零额外依赖**：仅需 Python 3.10+ 标准库与支持 WebGL 2 的现代浏览器，无需 `pip` / `npm` 安装。
 - **完全离线与本地处理**：Three.js、MediaPipe WASM 与 `.task` 模型均已随仓库内置；服务仅监听 `127.0.0.1`，摄像头画面仅在浏览器本地处理，不采集音频、不上传数据。
 
+> [!IMPORTANT]
+> **模型使用限制（除作者本人 `shiki-koto` 外）**
+> - **禁止商用**：严禁用于任何直接或间接商业/盈利用途。
+> - **禁止公开平台出现**：严禁将本模型及其任何画面（直播、录屏、视频、截图、渲染图、头像、二改衍生形象等）发布、上传或展示至任何公开社交平台、视频/直播平台或公开网站。
+> - **仅限个人本机私下非公开学习与测试**，禁止二次分发。完整条款见 [LICENSE](LICENSE)。
+
 ## 效果预览
 
 ![控制台预览](docs/preview-console.jpg)
@@ -79,6 +85,8 @@ python3 server.py --port 17764 --no-open
 
 ```text
 dragon-v4-facecap/
+├── LICENSE                 # 模型与代码使用许可（禁商用、仅作者可公开展示）
+├── THIRD_PARTY_NOTICES.md  # 第三方依赖许可说明
 ├── server.py               # 本地静态资源与参数持久化服务（Python 标准库）
 ├── start.cmd               # Windows 一键启动脚本
 ├── docs/
@@ -123,6 +131,5 @@ node tests/hand_contacts.mjs
 
 ## 第三方组件与许可
 
-内置第三方运行时组件（Three.js、MediaPipe Tasks Vision 及对应模型文件）的版权与许可信息见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
-
-本仓库中的原创 3D 模型与代码未附带开源许可证文件，默认保留所有权利；如需对外授权使用或二次分发，请先联系作者或等待补充许可证说明。
+- **本仓库模型与代码**：**禁止商用**；除作者本人（式 / `shiki-koto`）外，**禁止本模型及其任何画面出现在任何公开社交平台或公开渠道**，禁止未经授权二次分发。详见 [LICENSE](LICENSE)。
+- **内置第三方组件**：Three.js（MIT）、MediaPipe Tasks Vision 及对应模型文件（Apache-2.0）的版权与许可信息见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

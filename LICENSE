@@ -1,0 +1,119 @@
+Copyright (c) 2026 式 (shiki-koto). All rights reserved.
+
+================================================================================
+使用许可与条款（中文）
+================================================================================
+
+本仓库内容分为以下三类：
+
+1. 模型与角色资产（Model & Character Assets）
+   包括 `model/dragon-boy.blend`、`web/actor.bin`、`web/actor.json`、
+   `docs/preview-*.jpg`，以及由上述文件生成的任何渲染图、截图、录屏、导出文件、
+   修改版与衍生内容。
+
+2. 原创代码与文档（Original Code & Documentation）
+   包括本仓库中除“模型与角色资产”和 `web/vendor/` 第三方组件以外的全部文件。
+
+3. 第三方组件（Third-Party Components）
+   位于 `web/vendor/` 目录下的 Three.js、MediaPipe Tasks Vision 及对应模型文件，
+   各自遵循其原有开源许可证，详见 `THIRD_PARTY_NOTICES.md`。
+
+--------------------------------------------------------------------------------
+一、模型与角色资产使用条款
+--------------------------------------------------------------------------------
+
+除作者本人（式 / shiki-koto）外，任何个人、团体或组织获取本仓库中的模型与角色
+资产时，必须遵守以下条款：
+
+1. 严禁商用（Non-Commercial Only）
+   禁止以任何形式将本模型用于直接或间接的商业/盈利目的，包括但不限于：
+   售卖、转售、出租、有偿分发、广告宣传、商业接单、商业直播、带货、赞助/打赏
+   变现、众筹、会员/付费内容，或集成到商业软件、游戏、应用与服务中。
+
+2. 禁止出现在任何公开社交平台（No Public Social Platforms — Author Only）
+   除作者本人外，禁止将本模型及其任何画面（包括但不限于实时直播、录屏、视频、
+   截图、渲染图、头像、封面、动态、表情包或修改/衍生形象）发布、上传、展示或
+   传播至任何公开社交平台、视频平台、直播平台、论坛、社区或公开网站（例如但不
+   限于 Bilibili、抖音、TikTok、小红书、微博、YouTube、Twitch、X/Twitter、
+   Instagram 等）。
+
+3. 仅限个人本机非公开使用（Personal Offline Use Only）
+   未经作者书面授权，仅允许在个人本机环境中进行私下的学习、研究与本地测试预览。
+
+4. 禁止二次分发（No Redistribution）
+   未经作者明确书面许可，禁止重新上传、转发、打包或二次分发本模型文件及其修改
+   版、拆分件或衍生模型。
+
+5. 作者本人保留全部权利
+   作者本人（式 / shiki-koto）对本模型与角色资产拥有完整版权与全部权利，上述
+   限制不适用于作者本人。
+
+--------------------------------------------------------------------------------
+二、原创代码与文档条款
+--------------------------------------------------------------------------------
+
+除在本机运行本仓库进行个人学习与非公开测试外，本仓库的原创代码与文档保留所有
+权利（All Rights Reserved）。未经作者明确书面许可，不得用于商业用途或进行
+二次分发。
+
+--------------------------------------------------------------------------------
+三、免责声明
+--------------------------------------------------------------------------------
+
+本仓库内容按“原样”（"AS IS"）提供，不附带任何明示或暗示的担保。在任何情况下，
+作者均不对因使用或无法使用本仓库内容而产生的任何直接或间接损害承担责任。
+
+================================================================================
+License & Terms of Use (English)
+================================================================================
+
+This repository contains three categories of content:
+
+1. Model & Character Assets
+   `model/dragon-boy.blend`, `web/actor.bin`, `web/actor.json`,
+   `docs/preview-*.jpg`, and any renders, screenshots, recordings, exported
+   files, modifications, or derivative works created from them.
+
+2. Original Code & Documentation
+   All other files in this repository except Model & Character Assets and the
+   third-party components under `web/vendor/`.
+
+3. Third-Party Components
+   Files under `web/vendor/` (Three.js, MediaPipe Tasks Vision, and bundled
+   MediaPipe models) remain subject to their respective upstream licenses. See
+   `THIRD_PARTY_NOTICES.md` for details.
+
+1. Model & Character Assets Terms
+   For everyone other than the author (式 / shiki-koto):
+   - NO COMMERCIAL USE: You may not use the model or character assets for any
+     direct or indirect commercial or revenue-generating purpose (including
+     selling, reselling, renting, paid distribution, advertising, commissions,
+     monetized streaming, sponsorships, paid memberships, or integration into
+     commercial products, games, apps, or services).
+   - NO PUBLIC SOCIAL PLATFORMS: Except for the author personally, the model
+     and any visual appearance of it (including live streams, recordings,
+     videos, screenshots, renders, avatars, banners, stickers, or modified/
+     derivative versions) may NOT be posted, uploaded, streamed, displayed, or
+     distributed on any public social platform, video platform, streaming
+     platform, forum, community, or public website (including, without
+     limitation, Bilibili, Douyin, TikTok, Xiaohongshu, Weibo, YouTube, Twitch,
+     X/Twitter, Instagram, etc.).
+   - PERSONAL PRIVATE USE ONLY: Without prior written permission from the
+     author, you may only use the model locally on your own device for private,
+     non-public, non-commercial study and testing.
+   - NO REDISTRIBUTION: Without prior written permission from the author, you
+     may not re-upload, mirror, repackage, or redistribute the model files or
+     any modified/derivative versions.
+   - AUTHOR EXCEPTION: The author (式 / shiki-koto) retains all rights and is
+     exempt from all restrictions above.
+
+2. Original Code & Documentation Terms
+   All rights reserved, except for running this repository locally for private,
+   non-commercial study and testing. Commercial use or redistribution requires
+   prior written permission from the author.
+
+3. Disclaimer
+   THE SOFTWARE AND ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   USE OF THIS REPOSITORY.
