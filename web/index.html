@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龙角少年 · 3D 面部捕捉</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="ready">
+<main>
+<header>
+  <div class="mark">
+    <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M4 6Q-1 19 11 24L7 13L17 19L14 28L18 32L22 28L19 19L29 13L25 24Q37 19 32 6L24 10L18 15L12 10Z"/>
+    </svg>
+    龙角少年<span>V4.4</span>
+  </div>
+  <div class="flag"><i></i>本机运行</div>
+</header>
+<div class="grid">
+  <section id="monitor">
+    <canvas></canvas>
+    <div class="meta"><b>实时预览</b><span id="fps">正在加载模型</span></div>
+    <div id="swatches">
+      <button type="button" aria-label="灰紫" style="--ink:#beb8bc"></button>
+      <button type="button" aria-label="暖黑" class="on" style="--ink:#332a2a"></button>
+      <button type="button" aria-label="绿幕" style="--ink:#36aa63"></button>
+      <button type="button" aria-label="透明网格" style="--ink:transparent"></button>
+    </div>
+    <div id="error" hidden></div>
+  </section>
+  <aside>
+    <section>
+      <div class="row"><h2>面部捕捉</h2><span id="status">待机</span></div>
+      <div class="row"><button type="button" id="camera" disabled class="main">开启摄像头</button><button type="button" id="demo" disabled>动作演示</button></div>
+      <div class="row small"><label><input type="checkbox" id="mirror" checked>镜像跟随</label><button type="button" id="cal" disabled>校准正脸</button></div>
+      <div class="row small hand-row"><label><input type="checkbox" role="switch" id="hands" aria-describedby="handStatus">手部跟随</label><span id="handStatus" role="status">已关闭</span></div>
+      <p id="notice" role="status">摄像头画面仅在本机处理，不采集音频。</p>
+    </section>
+    <section class="row small">
+      <h2>模型控制</h2>
+      <label><input type="checkbox" role="switch" id="noEyeHighlights" autocomplete="off">无高光眼睛</label>
+    </section>
+    <section id="posePanel">
+      <div class="row"><h2>实时表情</h2><span class="good" id="recognition">等待输入</span></div>
+      <div id="channels"></div>
+      <button id="manualPout" type="button" aria-pressed="false" aria-label="嘟嘴"><strong>手动嘟嘴</strong><span id="poutState">已关闭 · 点击开启</span></button>
+      <p class="hint">抬眉触发震惊，眉头聚拢触发困惑。闭嘴聚拢识别嘟嘴，嘴角下压识别倒 U 嘴。开启手动嘟嘴时固定嘴型，眉眼仍跟随。</p>
+      <div class="row small"><label><input type="checkbox" id="autoBody" checked>跟随前倾和后仰</label></div>
+    </section>
+    <section>
+      <div class="row small"><h2>动作灵敏度</h2><div class="gain-actions"><button type="button" id="saveGains" class="save-btn">保存参数</button><button type="button" id="resetGains">全部重置</button></div></div>
+      <div id="hairPanel" role="group" aria-labelledby="hairTitle">
+        <div class="row small"><h3 id="hairTitle">头发物理</h3><button type="button" id="resetHair">重置头发</button></div>
+        <div id="hairSliders"></div>
+        <p class="hint">摆动幅度调至 0% 可固定发型。阻尼越高，发梢越快停止回摆。</p>
+      </div>
+      <div id="sliders"></div>
+      <p id="gainHint" role="status">双击滑块恢复默认值。点击「保存参数」可保存头发和动作设置。</p>
+    </section>
+    <section>
+      <h2>画面与滤镜</h2>
+      <div class="seg" id="framing"><button type="button">特写</button><button type="button" class="on">胸像</button><button type="button">半身</button><button type="button">全身</button></div>
+      <div class="seg presets" id="ps2filter"><button type="button" data-id="0">原版</button><button type="button" data-id="1">C0 经典</button><button type="button" data-id="2" class="on">C1 霓虹</button><button type="button" data-id="3">C2 午夜</button><button type="button" data-id="4">C3 樱紫</button></div>
+      <p class="hint" id="filterNote">C1 霓虹夜影：特丽珑 480i × 克制蒸汽波，紫暮暗部与柔和暖青辉光</p>
+      <label>滤镜强度<input type="range" id="retro" min="0" max="100" value="88"><output>88%</output></label>
+      <label>上下位置<input type="range" id="offset" min="-30" max="30" value="0"><output>0</output></label>
+      <label>复古暖光<input type="range" id="warmth" min="0" max="100" value="78"><output>78%</output></label>
+    </section>
+  </aside>
+</div>
+</main>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

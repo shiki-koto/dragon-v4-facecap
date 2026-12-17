@@ -1,0 +1,83 @@
+[
+  {
+    "name": "head",
+    "vertices": 58402,
+    "stride": 16,
+    "indices": 338232,
+    "keys": [
+      "puff"
+    ]
+  },
+  {
+    "name": "eyes",
+    "vertices": 13968,
+    "stride": 58,
+    "indices": 76344,
+    "keys": [
+      "wideL",
+      "wideR",
+      "liftL",
+      "liftR",
+      "knitL",
+      "knitR",
+      "inner",
+      "outerL",
+      "outerR",
+      "blinkL",
+      "blinkR",
+      "smile",
+      "brow",
+      "lidLiftL",
+      "lidLiftR"
+    ]
+  },
+  {
+    "name": "face",
+    "vertices": 62203,
+    "stride": 85,
+    "indices": 370002,
+    "keys": [
+      "wideL",
+      "wideR",
+      "puff",
+      "pout",
+      "stretch",
+      "press",
+      "blinkL",
+      "blinkR",
+      "jaw",
+      "smile",
+      "round",
+      "frown",
+      "vowelRound",
+      "vowelWide",
+      "grinOpen",
+      "lidLiftL",
+      "lidLiftR",
+      "nSmile",
+      "nJaw",
+      "nPuff",
+      "nPout",
+      "nWideL",
+      "nWideR",
+      "nRound"
+    ]
+  },
+  {
+    "name": "body",
+    "vertices": 131507,
+    "stride": 19,
+    "indices": 768438,
+    "keys": [
+      "thumbWeb",
+      "nThumbWeb"
+    ]
+  },
+  {
+    "name": "bag",
+    "vertices": 11962,
+    "stride": 13,
+    "indices": 69024,
+    "keys": []
+  }
+]
